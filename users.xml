@@ -1,0 +1,43 @@
+<users>
+  <user>
+    <name>george</name>
+    <pass>george</pass>
+    <station>Iasi</station>
+    <role>user</role>
+  </user>
+
+  <user>
+    <name>costel</name>
+    <pass>costel</pass>
+    <station>Bacau</station>
+    <role>user</role>
+  </user>
+
+  <user>
+    <name>maria</name>
+    <pass>maria</pass>
+    <station>Bucuresti</station>
+    <role>user</role>
+  </user>
+
+  <user>
+    <name>dan</name>
+    <pass>dan</pass>
+    <station>Focsani</station>
+    <role>user</role>
+  </user>
+
+  <user>
+    <name>ana</name>
+    <pass>ana</pass>
+    <station>Buzau</station>
+    <role>user</role>
+  </user>
+
+  <user>
+    <name>admin</name>
+    <pass>admin</pass>
+    <station>*</station>
+    <role>admin</role>
+  </user>
+</users>
